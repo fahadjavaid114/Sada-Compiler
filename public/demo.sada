@@ -1,0 +1,45 @@
+// Sada ke tamam bunyadi constructs ka viva demo
+kaam adad jor(adad a, adad b) {
+    wapas a + b;
+}
+
+adad umar;
+parho(umar);
+adad marks[3] = [80, 90, 75];
+adad kul = 0;
+ashari aadha = 0.5;
+harf grade = 'A';
+matn status = "Eligible";
+bool theek = umar >= 18 aur nahin (umar == 99);
+
+agar (theek) {
+    agar (marks[0] > 70) {
+        likho(status);
+    }
+} warna {
+    likho("Not eligible");
+}
+
+gin (adad i = 0; i < 3; i = i + 1) {
+    kul = jor(kul, marks[i]);
+}
+
+adad ginti = 0;
+jabtak (ginti < 2) {
+    ginti = ginti + 1;
+}
+karo {
+    ginti = ginti - 1;
+} jabtak (ginti > 0);
+
+chuno (grade) {
+    case 'A':
+        likho(grade);
+    default:
+        likho('X');
+}
+
+marks[0] = marks[0] + 1;
+likho(marks[0]);
+likho(kul + aadha);
+likho(ginti);

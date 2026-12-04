@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ur-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sada Roman Urdu programming language aur CS 4031 compiler playground.">
+  <title>Sada Compiler</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="page-heading">
+      <div>
+        <p class="course">CS 4031 · Compiler Construction</p>
+        <h1>Sada Compiler</h1>
+        <p class="description">Roman Urdu mein code likhein aur compiler ke har phase ka output dekhein.</p>
+      </div>
+      <button type="button" class="primary" id="run">Compile karein</button>
+    </header>
+    <div class="workbench">
+      <section class="card editor" aria-labelledby="source-label">
+        <div class="card-heading">
+          <h2 id="source-label"><label for="source">Sada code</label></h2>
+          <button type="button" id="example">Demo load karein</button>
+        </div>
+        <textarea id="source" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+        <div class="input-area">
+          <label for="stdin">Program input <span>Har value alag line par</span></label>
+          <textarea id="stdin" spellcheck="false" autocapitalize="off"></textarea>
+        </div>
+      </section>
+      <section class="card results" aria-labelledby="results-heading">
+        <div class="card-heading">
+          <h2 id="results-heading">Compiler ka nateeja</h2>
+        </div>
+        <div class="phase" id="phase"></div>
+        <p id="status" role="status">Code compile karein.</p>
+        <pre id="result" tabindex="0" aria-label="Selected compiler phase output"></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

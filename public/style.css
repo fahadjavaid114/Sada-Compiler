@@ -1,0 +1,49 @@
+* { box-sizing: border-box; }
+
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #162436;
+  background: #eef3f8;
+}
+
+body { margin: 0; }
+main { width: min(90rem, 100%); margin: 0 auto; padding: 3rem clamp(1rem, 4vw, 4rem) 2rem; }
+.page-heading { display: flex; align-items: end; justify-content: space-between; gap: 1.25rem; margin-bottom: 1.6rem; }
+.course { color: #28625b; font-weight: 700; font-size: .875rem; margin: 0; }
+h1 { font-size: clamp(2.4rem, 6vw, 4.4rem); line-height: 1; letter-spacing: -.055em; margin: .45rem 0 .65rem; }
+.description { margin: 0; color: #43566b; }
+.workbench { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.card { min-width: 0; border: 1px solid #ccd8e4; border-radius: .85rem; background: white; overflow: hidden; }
+.card-heading { display: flex; align-items: center; justify-content: space-between; gap: .6rem; min-height: 3.55rem; padding: .7rem 1rem; border-bottom: 1px solid #dce5ee; }
+h2 { font-size: 1.025rem; margin: 0; }
+button { border: 1px solid #bccadb; background: #f6f9fc; color: #1c3548; border-radius: .45rem; font: 650 .9rem system-ui, sans-serif; padding: .5rem .75rem; cursor: pointer; }
+button:hover { background: #e9f1f8; }
+button:focus-visible, textarea:focus-visible, pre:focus-visible { outline: 2px solid #167b70; outline-offset: -2px; }
+button:disabled { cursor: wait; opacity: .65; }
+.primary { background: #17665e; border-color: #17665e; color: white; min-width: 8.75rem; padding: .75rem 1rem; }
+.primary:hover { background: #104f48; }
+textarea, pre { display: block; width: 100%; font: .9rem/1.58 Consolas, 'Liberation Mono', monospace; tab-size: 4; }
+textarea { color: #172b42; background: #fbfdff; border: 0; padding: .85rem 1rem; resize: vertical; }
+#source { min-height: 23rem; }
+.input-area { border-top: 1px solid #dce5ee; }
+.input-area label { display: block; padding: .65rem 1rem; font-size: .9rem; font-weight: 650; }
+.input-area span { margin-inline-start: .45rem; color: #526479; font-weight: 400; }
+#stdin { min-height: 4.75rem; }
+.phase { display: flex; flex-wrap: wrap; gap: .35rem; padding: .65rem .75rem; border-bottom: 1px solid #dce5ee; }
+.phase button { padding: .3rem .54rem; font-size: .875rem; }
+.phase button[aria-pressed="true"] { background: #ddeeea; border-color: #78a8a0; color: #174f48; }
+#status { color: #42566b; margin: 0; padding: .55rem 1rem; min-height: 2.4rem; font-size: .9rem; }
+#status.error { color: #a42125; }
+pre { white-space: pre; overflow: auto; margin: 0; padding: .85rem 1rem; color: #e0effb; background: #13253a; height: 25.35rem; }
+
+@media (max-width: 53rem) {
+  main { padding-top: 1.5rem; }
+  .workbench { grid-template-columns: 1fr; }
+  #source, pre { min-height: 17rem; }
+  pre { height: 20rem; }
+}
+
+@media (max-width: 30rem) {
+  .page-heading { align-items: start; flex-direction: column; }
+}

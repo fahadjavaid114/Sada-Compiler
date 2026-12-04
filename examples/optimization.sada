@@ -1,0 +1,23 @@
+kaam adad kaafi(adad input, adad factor) {
+    // Loop mein base dobara calculate hota hai; is ki values loop mein nahin badaltin.
+    adad base = factor + 2;
+    adad i = 0;
+    adad total = 0;
+    jabtak (i < input) {
+        total = total + base * 3;
+        i = i + 1;
+    }
+    wapas total;
+}
+adad x;
+parho(x);
+adad copy = x;
+adad a = copy * 2;
+adad b = copy * 2;
+adad unused = 7 + 3;
+agar (sach) {
+    likho(a + b + 2 * 3);
+} warna {
+    likho("Yeh branch kabhi nahin chalegi");
+}
+likho(kaafi(3, x));
