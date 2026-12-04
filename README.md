@@ -1,6 +1,6 @@
 # Sada Compiler
 
-CS 4031 · Compiler Construction · Final Semester Project
+CS 4031 · Compiler Construction · Semester Final Project
 
 | Group member | Roll number |
 |---|---|
