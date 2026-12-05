@@ -11,10 +11,10 @@ body { margin: 0; }
 main { width: min(90rem, 100%); margin: 0 auto; padding: 3rem clamp(1rem, 4vw, 4rem) 2rem; }
 .page-heading { display: flex; align-items: end; justify-content: space-between; gap: 1.25rem; margin-bottom: 1.6rem; }
 .course { color: #28625b; font-weight: 700; font-size: .875rem; margin: 0; }
-h1 { font-size: clamp(2.4rem, 6vw, 4.4rem); line-height: 1; letter-spacing: -.055em; margin: .45rem 0 .65rem; }
+.title-row { display: flex; align-items: center; flex-wrap: wrap; gap: .35rem .8rem; margin: .45rem 0 .65rem; }
+h1 { font-size: clamp(2.4rem, 6vw, 4.4rem); line-height: 1; letter-spacing: -.055em; margin: 0; }
 .description { margin: 0; color: #43566b; }
-.page-actions { display: flex; align-items: center; gap: .65rem; flex-wrap: wrap; }
-.source-link { display: inline-flex; align-items: center; padding: .75rem 1rem; border: 1px solid #bccadb; border-radius: .45rem; background: #f6f9fc; color: #1c3548; font-size: .9rem; font-weight: 650; text-decoration: none; }
+.source-link { display: inline-flex; align-items: center; padding: .4rem .65rem; border: 1px solid #bccadb; border-radius: .45rem; background: #f6f9fc; color: #1c3548; font-size: .9rem; font-weight: 650; text-decoration: none; }
 .source-link:hover { background: #e9f1f8; }
 .workbench { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .card { min-width: 0; border: 1px solid #ccd8e4; border-radius: .85rem; background: white; overflow: hidden; }
@@ -49,4 +49,5 @@ pre { white-space: pre; overflow: auto; margin: 0; padding: .85rem 1rem; color: 
 
 @media (max-width: 30rem) {
   .page-heading { align-items: start; flex-direction: column; }
+  h1 { font-size: clamp(1.85rem, 8.3vw, 2.4rem); }
 }
