@@ -4,6 +4,7 @@ const run = document.querySelector("#run");
 const example = document.querySelector("#example");
 const showBasics = document.querySelector("#show-basics");
 const basics = document.querySelector("#basics");
+const themeToggle = document.querySelector("#theme-toggle");
 const status = document.querySelector("#status");
 const result = document.querySelector("#result");
 const phaseList = document.querySelector("#phase");
@@ -23,6 +24,29 @@ const phases = {
 const buttons = {};
 let selected = "output";
 let data = null;
+
+const themeKey = "sada-theme";
+
+function applyTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  themeToggle.setAttribute("aria-pressed", String(theme === "dark"));
+}
+
+try {
+  applyTheme(localStorage.getItem(themeKey) === "dark" ? "dark" : "light");
+} catch {
+  applyTheme("light");
+}
+
+themeToggle.addEventListener("click", () => {
+  const theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  applyTheme(theme);
+  try {
+    localStorage.setItem(themeKey, theme);
+  } catch {
+    // The toggle still works when the browser blocks storage.
+  }
+});
 
 function message(text, error = false) {
   status.textContent = text;
