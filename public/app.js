@@ -29,7 +29,7 @@ const themeKey = "sada-theme";
 
 function applyTheme(theme) {
   document.documentElement.dataset.theme = theme;
-  themeToggle.setAttribute("aria-pressed", String(theme === "dark"));
+  themeToggle.textContent = theme === "dark" ? "Light mode" : "Dark mode";
 }
 
 try {
