@@ -13,13 +13,16 @@ main { width: min(90rem, 100%); margin: 0 auto; padding: 3rem clamp(1rem, 4vw, 4
 .course { color: #28625b; font-weight: 700; font-size: .875rem; margin: 0; }
 h1 { font-size: clamp(2.4rem, 6vw, 4.4rem); line-height: 1; letter-spacing: -.055em; margin: .45rem 0 .65rem; }
 .description { margin: 0; color: #43566b; }
+.page-actions { display: flex; align-items: center; gap: .65rem; flex-wrap: wrap; }
+.source-link { display: inline-flex; align-items: center; padding: .75rem 1rem; border: 1px solid #bccadb; border-radius: .45rem; background: #f6f9fc; color: #1c3548; font-size: .9rem; font-weight: 650; text-decoration: none; }
+.source-link:hover { background: #e9f1f8; }
 .workbench { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .card { min-width: 0; border: 1px solid #ccd8e4; border-radius: .85rem; background: white; overflow: hidden; }
 .card-heading { display: flex; align-items: center; justify-content: space-between; gap: .6rem; min-height: 3.55rem; padding: .7rem 1rem; border-bottom: 1px solid #dce5ee; }
 h2 { font-size: 1.025rem; margin: 0; }
 button { border: 1px solid #bccadb; background: #f6f9fc; color: #1c3548; border-radius: .45rem; font: 650 .9rem system-ui, sans-serif; padding: .5rem .75rem; cursor: pointer; }
 button:hover { background: #e9f1f8; }
-button:focus-visible, textarea:focus-visible, pre:focus-visible { outline: 2px solid #167b70; outline-offset: -2px; }
+button:focus-visible, .source-link:focus-visible, textarea:focus-visible, pre:focus-visible { outline: 2px solid #167b70; outline-offset: -2px; }
 button:disabled { cursor: wait; opacity: .65; }
 .primary { background: #17665e; border-color: #17665e; color: white; min-width: 8.75rem; padding: .75rem 1rem; }
 .primary:hover { background: #104f48; }

@@ -1,5 +1,11 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "outputDirectory": "public"
+  "outputDirectory": "public",
+  "functions": {
+    "api/compile.py": {
+      "includeFiles": "sada/bin/sada-front",
+      "excludeFiles": "{build/**,docs/**,examples/**,tests/**,**/__pycache__/**,requirements-native.txt}"
+    }
+  }
 }

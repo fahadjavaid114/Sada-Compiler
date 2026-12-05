@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 /build/
-/sada/bin/
+/sada/bin/*
+!/sada/bin/sada-front
 /.vercel/
 /.venv/
