@@ -19,6 +19,7 @@ h1 { font-size: clamp(2.4rem, 6vw, 4.4rem); line-height: 1; letter-spacing: -.05
 .workbench { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .card { min-width: 0; border: 1px solid #ccd8e4; border-radius: .85rem; background: white; overflow: hidden; }
 .card-heading { display: flex; align-items: center; justify-content: space-between; gap: .6rem; min-height: 3.55rem; padding: .7rem 1rem; border-bottom: 1px solid #dce5ee; }
+.editor-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .45rem; }
 h2 { font-size: 1.025rem; margin: 0; }
 button { border: 1px solid #bccadb; background: #f6f9fc; color: #1c3548; border-radius: .45rem; font: 650 .9rem system-ui, sans-serif; padding: .5rem .75rem; cursor: pointer; }
 button:hover { background: #e9f1f8; }
@@ -39,6 +40,34 @@ textarea { color: #172b42; background: #fbfdff; border: 0; padding: .85rem 1rem;
 #status { color: #42566b; margin: 0; padding: .55rem 1rem; min-height: 2.4rem; font-size: .9rem; }
 #status.error { color: #a42125; }
 pre { white-space: pre; overflow: auto; margin: 0; padding: .85rem 1rem; color: #e0effb; background: #13253a; height: 25.35rem; }
+
+#basics {
+  width: min(43rem, calc(100% - 1.5rem));
+  max-height: min(46rem, 90dvh);
+  padding: 0;
+  border: 1px solid #ccd8e4;
+  border-radius: .85rem;
+  color: #162436;
+  background: white;
+  box-shadow: 0 1rem 3rem #13253a40;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+#basics::backdrop { background: #13253a91; }
+.basics-heading { position: sticky; top: 0; display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .85rem 1rem; background: white; border-bottom: 1px solid #dce5ee; }
+.basics-heading h2 { font-size: 1.25rem; }
+.basics-content { padding: 1rem; line-height: 1.5; }
+.basics-content section + section { margin-top: 1.25rem; }
+.basics-content h3 { margin: 0 0 .45rem; font-size: 1.05rem; }
+.basics-content p { margin: .5rem 0; color: #43566b; }
+.basics-content table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.basics-content th, .basics-content td { padding: .35rem .4rem; border-bottom: 1px solid #dce5ee; text-align: left; vertical-align: top; }
+.basics-content code { font-family: Consolas, "Liberation Mono", monospace; }
+.basics-content :not(pre) > code { padding: .1em .2em; border-radius: .2rem; background: #eef3f8; color: #174f48; }
+.basics-content pre { height: auto; min-height: 0; border-radius: .45rem; }
+.operator-list { display: grid; grid-template-columns: auto 1fr; gap: .35rem .75rem; margin: .5rem 0; }
+.operator-list dt { font-weight: 650; }
+.operator-list dd { margin: 0; }
 
 @media (max-width: 53rem) {
   main { padding-top: 1.5rem; }

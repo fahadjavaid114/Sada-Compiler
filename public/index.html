@@ -25,7 +25,10 @@
       <section class="card editor" aria-labelledby="source-label">
         <div class="card-heading">
           <h2 id="source-label"><label for="source">Sada code</label></h2>
-          <button type="button" id="example">Demo load karein</button>
+          <div class="editor-actions">
+            <button type="button" id="example">Demo load karein</button>
+            <button type="button" id="show-basics" aria-haspopup="dialog" aria-controls="basics">Basics</button>
+          </div>
         </div>
         <textarea id="source" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
         <div class="input-area">
@@ -43,5 +46,107 @@
       </section>
     </div>
   </main>
+  <dialog id="basics" aria-labelledby="basics-heading">
+    <div class="basics-heading">
+      <h2 id="basics-heading">Sada ke basics</h2>
+      <form method="dialog"><button autofocus>Band karein</button></form>
+    </div>
+    <div class="basics-content">
+      <section>
+        <h3>Data types aur variables</h3>
+        <table>
+          <thead><tr><th scope="col">Type</th><th scope="col">Sada</th><th scope="col">Declaration</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Integer</th><td><code>adad</code></td><td><code>adad umar = 19;</code></td></tr>
+            <tr><th scope="row">Float</th><td><code>ashari</code></td><td><code>ashari rate = 2.5;</code></td></tr>
+            <tr><th scope="row">Character</th><td><code>harf</code></td><td><code>harf grade = 'A';</code></td></tr>
+            <tr><th scope="row">String</th><td><code>matn</code></td><td><code>matn naam = "Ali";</code></td></tr>
+            <tr><th scope="row">Boolean</th><td><code>bool</code></td><td><code>bool theek = sach;</code></td></tr>
+          </tbody>
+        </table>
+        <p><code>sach</code> true hai aur <code>jhoot</code> false. <code>adad umar;</code> se declaration hoti hai, aur <code>umar = 20;</code> se assignment. Variable name letter ya underscore se shuru karein. Uppercase aur lowercase names alag hain.</p>
+      </section>
+
+      <section>
+        <h3>Input aur output</h3>
+        <p><code>parho</code> input leta hai aur <code>likho</code> output dikhata hai. Is example ke liye <strong>Program input</strong> mein <code>19</code> likhein. Har input value alag line par dein.</p>
+        <pre><code data-sada-example>adad umar;
+parho(umar);
+likho(umar);</code></pre>
+      </section>
+
+      <section>
+        <h3>Operators</h3>
+        <dl class="operator-list">
+          <dt>Hisab</dt><dd><code>+ - * / %</code> · <code>%</code> remainder deta hai.</dd>
+          <dt>Comparison</dt><dd><code>== != &lt; &lt;= &gt; &gt;=</code></dd>
+          <dt>Logic</dt><dd><code>aur</code> (and), <code>ya</code> (or), <code>nahin</code> (not)</dd>
+          <dt>Assignment</dt><dd><code>x = 5;</code> value set karta hai. <code>x == 5</code> equality check karta hai.</dd>
+        </dl>
+        <p><code>( )</code> expression ko group karte hain. <code>7 / 2</code> ka result <code>3</code> hai. Agar aik operand <code>ashari</code> ho, doosra bhi <code>ashari</code> mein convert hota hai. Is liye <code>7.0 / 2</code> ka result <code>3.5</code> hai.</p>
+      </section>
+
+      <section>
+        <h3>If aur else</h3>
+        <p><code>agar</code> if hai aur <code>warna</code> optional else. Condition <code>bool</code> honi chahiye. <code>agar</code> ke andar doosra <code>agar</code> bhi likh sakte hain.</p>
+        <pre><code data-sada-example>adad umar = 19;
+agar (umar &gt;= 18 aur nahin (umar == 99)) {
+    likho("Eligible");
+} warna {
+    likho("Not eligible");
+}</code></pre>
+      </section>
+
+      <section>
+        <h3>Switch, case aur default</h3>
+        <p><code>chuno</code> switch hai. <code>case</code> ki value selector ke type se match kare. <code>default</code> aakhir mein optional hai. Match ke baad Sada khud switch se bahar nikalta hai.</p>
+        <pre><code data-sada-example>harf grade = 'A';
+chuno (grade) {
+    case 'A':
+        likho("Pass");
+    default:
+        likho("Doosra grade");
+}</code></pre>
+      </section>
+
+      <section>
+        <h3>Loops</h3>
+        <p><code>gin</code> for loop, <code>jabtak</code> while loop, aur <code>karo { … } jabtak (…);</code> do-while loop hai. <code>karo</code> ki body pehli condition check se pehle chalti hai.</p>
+        <pre><code data-sada-example>gin (adad i = 0; i &lt; 3; i = i + 1) {
+    likho(i);
+}
+
+adad n = 0;
+jabtak (n &lt; 2) {
+    n = n + 1;
+}
+
+karo {
+    likho(n);
+    n = n - 1;
+} jabtak (n &gt; 0);</code></pre>
+      </section>
+
+      <section>
+        <h3>Functions aur arrays</h3>
+        <p><code>kaam</code> se function declare karein aur <code>wapas</code> se value return karein. Array ka size declaration mein dein. Index <code>0</code> se shuru hota hai.</p>
+        <pre><code data-sada-example>kaam adad jor(adad a, adad b) {
+    wapas a + b;
+}
+
+adad marks[3] = [80, 90, 75];
+marks[0] = 81;
+likho(jor(marks[0], marks[1]));</code></pre>
+      </section>
+
+      <section>
+        <h3>Comments aur punctuation</h3>
+        <p>Declaration, assignment aur <code>likho</code> jaisi statements ke end par <code>;</code> lagayein. <code>{ }</code> code blocks ke liye, <code>[ ]</code> arrays ke liye, <code>,</code> list items ke beech aur <code>:</code> case labels ke baad use hota hai. Character ke liye single quotes aur string ke liye double quotes use karein.</p>
+        <pre><code data-sada-example>// Single-line comment
+/* Block comment */
+likho("Assalam o alaikum");</code></pre>
+      </section>
+    </div>
+  </dialog>
 </body>
 </html>

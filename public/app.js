@@ -2,6 +2,8 @@ const source = document.querySelector("#source");
 const stdin = document.querySelector("#stdin");
 const run = document.querySelector("#run");
 const example = document.querySelector("#example");
+const showBasics = document.querySelector("#show-basics");
+const basics = document.querySelector("#basics");
 const status = document.querySelector("#status");
 const result = document.querySelector("#result");
 const phaseList = document.querySelector("#phase");
@@ -97,5 +99,6 @@ async function compile() {
 }
 
 example.addEventListener("click", loadExample);
+showBasics.addEventListener("click", () => basics.showModal());
 run.addEventListener("click", compile);
 loadExample();
